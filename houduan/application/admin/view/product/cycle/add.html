@@ -1,0 +1,58 @@
+<form id="add-form" class="form-horizontal" role="form" data-toggle="validator" method="POST" action="">
+
+    <input id="c-product_id" data-rule="" class="form-control" name="row[product_id]" type="hidden" value="{$product_id}">
+    <div class="form-group">
+        <label class="control-label col-xs-12 col-sm-2">{:__('Type')}:</label>
+        <div class="col-xs-12 col-sm-8">
+                        
+            <select  id="c-type" data-rule="required" class="form-control selectpicker" name="row[type]">
+                {foreach name="typeList" item="vo"}
+                    <option value="{$key}" {in name="key" value="1"}selected{/in}>{$vo}</option>
+                {/foreach}
+            </select>
+
+        </div>
+    </div>
+    <div class="form-group">
+        <label class="control-label col-xs-12 col-sm-2">{:__('Period')}:</label>
+        <div class="col-xs-12 col-sm-8">
+            <input id="c-period" data-rule="required" class="form-control" name="row[period]" type="number" value="0">
+        </div>
+    </div>
+    <div class="form-group">
+        <label class="control-label col-xs-12 col-sm-2">{:__('Max_amount')}:</label>
+        <div class="col-xs-12 col-sm-8">
+            <input id="c-max_amount" data-rule="required" class="form-control" name="row[max_amount]" type="number" value="0">
+        </div>
+    </div>
+    <div class="form-group">
+        <label class="control-label col-xs-12 col-sm-2">{:__('Min_amount')}:</label>
+        <div class="col-xs-12 col-sm-8">
+            <input id="c-min_amount" data-rule="required" class="form-control" name="row[min_amount]" type="number" value="0">
+        </div>
+    </div>
+    <div class="form-group">
+        <label class="control-label col-xs-12 col-sm-2">{:__('Wdds')}:</label>
+        <div class="col-xs-12 col-sm-8">
+            <input id="c-wdds" data-rule="required" class="form-control" step="0.01" name="row[wdds]" type="number" value="0.00">
+        </div>
+    </div>
+    <div class="form-group">
+        <label class="control-label col-xs-12 col-sm-2">{:__('Odds')}:</label>
+        <div class="col-xs-12 col-sm-8">
+            <input id="c-odds" data-rule="required" class="form-control" step="0.01" name="row[odds]" type="number" value="0.00">
+        </div>
+    </div>
+    <div class="form-group">
+        <label class="control-label col-xs-12 col-sm-2">{:__('Remark')}:</label>
+        <div class="col-xs-12 col-sm-8">
+            <input id="c-remark" data-rule="required" class="form-control" name="row[remark]" type="text" value="">
+        </div>
+    </div>
+    <div class="form-group layer-footer">
+        <label class="control-label col-xs-12 col-sm-2"></label>
+        <div class="col-xs-12 col-sm-8">
+            <button type="submit" class="btn btn-primary btn-embossed disabled">{:__('OK')}</button>
+        </div>
+    </div>
+</form>

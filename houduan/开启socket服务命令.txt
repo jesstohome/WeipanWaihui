@@ -1,0 +1,5 @@
+netstat -anp |grep 8081
+//php server.php
+//php server.php start
+//php think workman start
+go目录下执行./awesomeProject1（新项目必须go项目根目录执行go build生成新的可执行二进制文件awesomeProject1）

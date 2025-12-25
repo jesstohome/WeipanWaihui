@@ -1,0 +1,243 @@
+@font-face {
+  font-family: CustomFont; /* 定义你的字体名称 */
+  src:
+    url('./PinFang_1.ttf') format('woff2'),
+    /* 字体文件的路径和格式 */ url('./PinFang_1.ttf') format('woff'); /* 可以提供多个字体文件以支持不同的浏览器 */
+}
+
+body {
+  //font-family: CustomFont, Arial, sans-serif; /* 使用你定义的字体，如果不可用则使用备用字体 */
+}
+
+.container {
+  padding: 1rem;
+  background: #f7f7f7;
+  color: #000;
+  font-family: CustomFont, Arial, sans-serif; /* 使用你定义的字体，如果不可用则使用备用字体 */
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  overflow-y: auto;
+  //  标签
+  .tag-row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    overflow-x: auto;
+
+    .tag {
+      background: #ffffff;
+      color: #a7a7a7;
+      font-weight: 600;
+      font-size: 1rem;
+      line-height: 15px;
+      padding: 0.6rem 1.4rem;
+      border-radius: 1.6rem;
+      letter-spacing: 2px;
+    }
+
+    .selected-tag {
+      background: #191919;
+      color: #ffffff;
+    }
+  }
+
+  .row-title {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 0.75rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #191919;
+    line-height: 1.2rem;
+
+    .sub-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #191919;
+      line-height: 1.2rem;
+    }
+  }
+
+  .content {
+    padding: 0rem 1rem 1.2rem 1rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .bottom {
+    // background: #ffffff;
+    padding: 1rem 0.8rem;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+:deep(.van-button--default){
+  border: none;
+}
+
+// 输入框
+.myInput {
+  height: 43px;
+  padding-left: 5px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #00ffdb;
+  border-radius: 20px;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+// 日期选择器
+.myDatePicker {
+  :deep(.van-picker) {
+    background: #091117 !important;
+  }
+  :deep(.van-picker__mask) {
+    background-image: none;
+  }
+  :deep(.van-picker-column__item) {
+    color: #fff !important;
+  }
+  :deep(.van-picker__toolbar) {
+    border-bottom: 1px solid #065952;
+  }
+  :deep(.van-picker__confirm) {
+    color: #009782;
+  }
+  :deep(.van-picker__frame) {
+    background-color: #009782;
+    opacity: 0.3;
+    right: 0;
+    left: 0;
+  }
+}
+
+// 动作面板
+.myActionSheet {
+  :deep(.van-action-sheet) {
+    background: none;
+    background-color: rgba(9, 17, 23, 0.8) !important;
+    border-top: 1px solid #009782;
+    color: #fff;
+  }
+  :deep(.van-action-sheet__item, .van-action-sheet__cancel) {
+    background: none;
+  }
+}
+
+// 选择器
+.myPicker {
+  :deep(.van-picker) {
+    background: #091117 !important;
+  }
+  :deep(.van-picker__mask) {
+    background-image: none;
+  }
+  :deep(.van-picker-column__item) {
+    color: #fff !important;
+  }
+  :deep(.van-picker__toolbar) {
+    border-bottom: 1px solid #065952;
+  }
+  :deep(.van-picker__confirm) {
+    color: #009782;
+  }
+  :deep(.van-picker__frame) {
+    background-color: #009782;
+    opacity: 0.3;
+    right: 0;
+    left: 0;
+  }
+}
+
+// 登录表单
+.form1{  
+:deep(.van-cell) {
+  padding: 0 12px;
+  background: none;
+}
+:deep(.van-field__control) {
+  color: #00ffdb !important;
+}
+:deep(.van-field__control::-webkit-input-placeholder) {
+  color: #009782;
+}
+// 按钮
+:deep(.van-button--default) {
+  border: none;
+  color: #000;
+}
+}
+
+// 边框
+.markborder{
+  border: 1px solid #104c52;
+  border-radius: 20px;
+}
+
+// 大标签页
+.markbigtabs {
+  :deep(.van-tab--active) {
+    background-color: #00ffdb;
+    border-radius: 30px;
+    color: #191117 !important;
+  }
+  :deep(.van-tabs__line) {
+    display: none;
+  }
+  :deep(.van-tabs--line .van-tabs__wrap) {
+    height: 55px;
+    border: 1px solid #00ffdb;
+    border-radius: 30px;
+  }
+  :deep(.van-tabs__nav) {
+    background-color: transparent;
+  }
+  :deep(.van-tab) {
+    color: #009782;
+  }
+  :deep(.van-tab__text--ellipsis) {
+   display: block;
+   text-align: center;
+  }
+}
+
+// 小标签页
+.marksmalltabs {
+  :deep(.van-tab--active) {
+    color: #00ffdb !important;
+  }
+  :deep(.van-tabs__line) {
+    background-color: #00ffdb;
+  }
+  :deep(.van-tabs--line .van-tabs__wrap) {
+    height: 40px;
+  }
+  :deep(.van-tabs__nav) {
+    background-color: transparent;
+  }
+  :deep(.van-tab) {
+    color: #009782;
+  }
+  :deep(.van-tab__text--ellipsis) {
+   display: block;
+   text-align: center;
+  }
+  :deep(.van-tab--shrink) {
+   padding: 0;
+   margin: 0 10px;
+  }
+  :deep(.van-tabs__nav--line.van-tabs__nav--shrink, .van-tabs__nav--line.van-tabs__nav--complete) {
+   padding-left: 0;
+   padding-right: 0;
+  }
+}

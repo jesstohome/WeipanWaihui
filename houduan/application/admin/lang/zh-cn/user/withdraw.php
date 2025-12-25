@@ -1,0 +1,33 @@
+<?php
+
+return [
+    'Id'            => 'ID',
+    'User_id'       => '用户ID',
+    'Order_sn'      => '提现单号',
+    'Type'          => '提现类型',
+    'Type 1'        => '数字货币',
+    'Type 2'        => '银行卡',
+    'Price'         => '提现金额',
+    'Real_price'    => '实际到账金额',
+    'Fee'           => '手续费',
+    'Bank_account'  => '银行账号名称',
+    'Bank_name'     => '银行名称',
+    'Bank_card'     => '银行卡号',
+    'Currency'      => '货币',
+    'Network'       => '货币网络',
+    'Blockchain'    => '区块链地址',
+    'Mark'          => '备注',
+    'Status'        => '状态',
+    'Status -1'     => '未通过',
+    'Set status to -1'=> '设为未通过',
+    'Status 0'      => '审核中',
+    'Set status to 0'=> '设为审核中',
+    'Status 1'      => '已提现',
+    'Set status to 1'=> '设为已提现',
+    'Admin_id'      => '管理员ID',
+    'Admin_msg'     => '处理说明',
+    'Createtime'    => '创建时间',
+    'Updatetime'    => '更新时间',
+    'User.id'       => 'ID',
+    'User.nickname' => '昵称'
+];

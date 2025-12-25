@@ -1,0 +1,67 @@
+export const locales = [
+  {
+    name: 'zh-TW',
+    content: {
+      time: '時間：',
+      open: '開：',
+      high: '高：',
+      low: '低：',
+      close: '收：',
+      volume: '成交量：',
+      turnover: '成交額：',
+      change: '漲幅：',
+    },
+  },
+  {
+    name: 'ja-jp',
+    content: {
+      time: '時間：',
+      open: '始値：',
+      high: '高値：',
+      low: '安値：',
+      close: '終値：',
+      volume: '出来高：',
+      turnover: '売買代金：',
+      change: '変動率：',
+    },
+  },
+  {
+    name: 'ko-kr',
+    content: {
+      time: '시간：',
+      open: '시가：',
+      high: '고가：',
+      low: '저가：',
+      close: '종가：',
+      volume: '거래량：',
+      turnover: '거래대금：',
+      change: '변동률：',
+    },
+  },
+  {
+    name: 'es-es',
+    content: {
+      time: 'Hora:',
+      open: 'Apertura:',
+      high: 'Máximo:',
+      low: 'Mínimo:',
+      close: 'Cierre:',
+      volume: 'Volumen:',
+      turnover: 'Facturación:',
+      change: 'Cambio:',
+    },
+  },
+  {
+    name: 'ru-ru',
+    content: {
+      time: 'Время:',
+      open: 'Открытие:',
+      high: 'Макс.:',
+      low: 'Мин.:',
+      close: 'Закрытие:',
+      volume: 'Объем:',
+      turnover: 'Оборот:',
+      change: 'Изменение:',
+    },
+  },
+]

@@ -1,0 +1,26 @@
+<form id="edit-form" class="form-horizontal" role="form" data-toggle="validator" method="POST" action="">
+    <div class="form-group">
+        <label for="c-recharge" class="control-label col-xs-12 col-sm-2">{:__('充值总金额')}:</label>
+        <div class="col-xs-12 col-sm-4">
+            <input id="c-recharge" data-rule="" class="form-control" name="row[recharge]" type="text" value="{$data.recharge|htmlentities}" readonly>
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="c-withdraw" class="control-label col-xs-12 col-sm-2">{:__('提现总金额')}:</label>
+        <div class="col-xs-12 col-sm-4">
+            <input id="c-withdraw" data-rule="" class="form-control" name="row[withdraw]" type="text" value="{$data.withdraw|htmlentities}" readonly>
+        </div>
+    </div>
+    <div class="form-group">
+        <label for="c-profit" class="control-label col-xs-12 col-sm-2">{:__('总利润')}:</label>
+        <div class="col-xs-12 col-sm-4">
+            <input id="c-profit" data-rule="" class="form-control" name="row[profit]" type="text" value="{$data.profit|htmlentities}" readonly>
+        </div>
+    </div>
+    <div class="form-group layer-footer">
+        <label class="control-label col-xs-12 col-sm-2"></label>
+        <div class="col-xs-12 col-sm-8">
+            <button type="reset" class="btn btn-primary btn-embossed btn-close" onclick="Layer.closeAll();">{:__('Close')}</button>
+        </div>
+    </div>
+</form>
